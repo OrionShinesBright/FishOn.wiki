@@ -33,5 +33,11 @@ But what about git?? Git is a version controller. It only helps you with mantain
 So far, you have only changed and committed your changes to your local machine's git repo. Now, we must push these to your branch on this github repo.
 The only difference is that git is local (offline), while github is global (online).
 - Run the command `git push origin chad`, to push your local commits to the `chad` branch
-- 
+- Open `https://github.com/OrionShinesBright/FishOn.git` to see if everything is ok
+
+### 6. Pull Requests:
+On the github repo, change your branch to chad. Just open ypour eyes, trust me, its there.
+EZ stuff. Normally when you push to a branch, github automatically is like "YOOOOO!!! this stuph cooollllll boiiiiiii!!!! Wanna add this to the master branch or something?? cuz you deserve to be part of the final product and not just rot in your chad branch!!"
+It will give you a button that says something like "Compare and Pull Request" or something. If not, go onto the `Pull Requests` tab and open one manually.
+Confirm the pull request, and leave the rest to me. I will merge it if stuff works! LESSSGOOOOO
 
